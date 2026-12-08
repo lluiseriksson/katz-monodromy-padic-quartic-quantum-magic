@@ -110,16 +110,16 @@ def make_fig1():
     ax.plot(ps, curves[7], "v-", color="#66a61e", lw=1.3, ms=4.0, alpha=0.85,
             label=r"$k=7$ odd ($\mathrm{SU}(5) \to 3$)")
     ax.plot(ps, kloost, "d--", color="#e6ab02", lw=1.3, ms=4.0, alpha=0.9,
-            label=r"Kloosterman $x^{-1}$ ($\mathrm{SL}(2) \to 3$)")
+            label=r"Kloosterman $x^{-1}$ ($\mathrm{SL}(4) \to 3$)")
     ax.plot(ps, curves[6], "D-", color="#d95f02", lw=1.7, ms=4.2,
             label=r"$k=6$ even ($\mathrm{Sp}(4) \to 4$)")
     ax.plot(ps, curves[8], "P-", color="#e7298a", lw=1.6, ms=4.5,
             label=r"$k=8$ even ($\mathrm{Sp}(6) \to 4$)")
 
     ax.text(126.0, 2.08, r"Alltop / SIC limit $= 2$", ha="right", va="bottom", fontsize=8.8, color="#333333")
-    ax.text(126.0, 3.12, r"Unitary $\mathrm{SU}(k-2)$ & $\mathrm{SL}(2)$ limit $= 3$", ha="right", va="bottom", fontsize=8.8, color="#333333")
+    ax.text(126.0, 3.12, r"Unitary $\mathrm{SU}(k-2)$ & $\mathrm{SL}(4)$ limit $= 3$", ha="right", va="bottom", fontsize=8.8, color="#333333")
     ax.text(65.0, 4.35, r"Symplectic $\mathrm{Sp}(k-2)$ limit $= 4$", ha="center", va="bottom", fontsize=8.8, color="#333333")
-    ax.annotate(r"$p=43$ ($7\mid p-1$)", xy=(43, 4.72), xytext=(51, 4.58),
+    ax.annotate(r"$k=7$ at $p=43$ ($7\mid p-1$)", xy=(43.2, 4.72), xytext=(51, 4.59),
                 arrowprops=dict(arrowstyle="->", color="#66a61e", lw=0.9),
                 fontsize=8.0, color="#447310")
 

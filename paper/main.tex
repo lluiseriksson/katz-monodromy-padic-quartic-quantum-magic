@@ -56,7 +56,7 @@ and Stabilizer-Fidelity Density Barriers}
 \maketitle
 
 \begin{abstract}
-Building on the exact identity $\Xi_G(\ket{\psi}) = 2^{-M_2(\ket{\psi})} = |G|^4 \|\psi\|_{U^3(G)}^8$ equating the $2$-stabilizer R\'enyi entropy (quantum magic) of a pure state on a finite abelian group $G$ with its Gowers $U^3$ uniformity norm, we uncover an unexpected arithmetic and algebro-geometric hierarchy governing non-stabilizer resources in prime, prime-power, and composite dimensions. First, for every prime $p \ge 5$ and every quartic phase state $\ket{\psi_f}$ ($f(x) = c_4 x^4 + c_3 x^3 + c_2 x^2 + c_1 x + c_0 \in \F_p[x]$, $c_4 \neq 0$), we prove the exact coefficient-independent law $\Xi_p(\ket{\psi_f}) = (3p^2 - 3p + 1)/p^3$, which yields as a two-line elementary corollary Birch's exact cubic fourth-moment identity $\sum_{b \in \F_p} \bigl|\sum_{x \in \F_p} \omega_p^{a x^3 + b x}\bigr|^4 = p^2(2p - 1)$ for all $p \ge 5$ and $a \in \F_p^*$ without invoking modular forms or elliptic curves. Over general composite moduli $\Z_d$, quartic magic obeys an exact Chinese Remainder Theorem multiplicative factorization with prime-power factor $\Xi_{p^e}(\ket{\psi_{x^4}}) = \bigl(\binom{e+2}{2}p^2 - e(e+2)p + \binom{e+1}{2}\bigr)/p^{e+2}$ for $p \ge 5$ (causing an asymptotic $2\log_2\log_p d$ bit magic deficit relative to primes), a shifted $3$-adic law $\Xi_{3^e} = f(3, e - 1)$ for $e \ge 2$, and a universal $2$-adic sign-cancellation law $\Xi_8 = 3/4$ and $\Xi_{2^e} = (e^2 - 7e + 26)/2^e$ for all $e \ge 4$. Second, we establish a parity-reflection hyperplane theorem: for odd $d$ and any even phase function $f(-u) = f(u)$, all $d^2$ symmetric Weyl--Heisenberg expectations are strictly real and $\Delta_{h_1}\Delta_{h_2}\Delta_{h_3} f(x) = 0$ identically on $2x + h_1 + h_2 + h_3 \equiv 0 \pmod d$, contributing $(d - 1)^3$ reflection cubes; combined with Katz--Deligne monodromy equidistribution and Schur's lemma on $V^{\otimes 2} = \Sym^2 V \oplus \mathbf{1} \oplus \Lambda^2_0 V$, this explains the sharp staircase in $p\,\Xi_p(\ket{\psi_{x^k}})$ jumping from $2$ ($k = 3$, Alltop) to $3$ ($k = 4$, odd $k \ge 5$ with $\SU(k-2)$, and Kloosterman $x^{-1}$ with $\SL(2)$) to $4$ (even $k \ge 6$ with $\Sp(k-2)$). Third, we derive the exact piecewise Stabilizer-Fidelity Parabola strictly sharpening the $U^1 \le U^3$ bound $\Xi_G \ge F_{\mathrm{stab}}^4$ for every $d \ge 2$ and $F \in [1/d, 1)$, proving a dimension-independent $4\log_2(1/\delta)$ magic ceiling for binary support states of density $\delta$ that traps all Paley quadratic-residue states $\ket{\Phi_{Q_p}}$ beneath $4$ bits while the signed Legendre character state $\ket{\chi_p}$ escapes logarithmically via an exact multiplicative scale reduction to the $\SU(2)$ Sato--Tate Catalan moment $C_2 = 2$. All core algebraic identities are formalized in standalone zero-import Lean~4.36.0 ($32$ theorems, zero \texttt{sorry}, zero \texttt{Classical.choice}) and cross-checked by an AST-audited zero-float exact $\Q$ and cyclotomic $\Z[\zeta_d]$ verifier.
+Building on the exact identity $\Xi_G(\ket{\psi}) = 2^{-M_2(\ket{\psi})} = |G|^4 \|\psi\|_{U^3(G)}^8$ equating the $2$-stabilizer R\'enyi entropy (quantum magic) of a pure state on a finite abelian group $G$ with its Gowers $U^3$ uniformity norm, we uncover an unexpected arithmetic and algebro-geometric hierarchy governing non-stabilizer resources in prime, prime-power, and composite dimensions. First, for every prime $p \ge 5$ and every quartic phase state $\ket{\psi_f}$ ($f(x) = c_4 x^4 + c_3 x^3 + c_2 x^2 + c_1 x + c_0 \in \F_p[x]$, $c_4 \neq 0$), we prove the exact coefficient-independent law $\Xi_p(\ket{\psi_f}) = (3p^2 - 3p + 1)/p^3$, while evaluating the $h_1 = 1$ shift slice yields a two-line elementary proof of the exact cubic exponential-sum fourth moment $\sum_{b \in \F_p} \bigl|\sum_{x \in \F_p} \omega_p^{a x^3 + b x}\bigr|^4 = p^2(2p - 1)$ (the affine-sheaf analogue of Birch's elliptic-curve fourth moment) uniformly for all $p \ge 5$ and $a \in \F_p^*$. Over general composite moduli $\Z_d$, quartic magic obeys an exact Chinese Remainder Theorem multiplicative factorization with prime-power factor $\Xi_{p^e}(\ket{\psi_{x^4}}) = \bigl(\binom{e+2}{2}p^2 - e(e+2)p + \binom{e+1}{2}\bigr)/p^{e+2}$ for $p \ge 5$ (satisfying $d\,\Xi_{p^e} = \frac{1}{2}(1-1/p)^2(\log_p d)^2(1 + O(1/e))$, causing an asymptotic $2\log_2\log_p d$ bit magic deficit relative to primes), a shifted $3$-adic law $\Xi_{3^e} = f(3, e - 1)$ for $e \ge 2$, and a universal $2$-adic sign-cancellation law $\Xi_8 = 3/4$ and $\Xi_{2^e} = (e^2 - 7e + 26)/2^e$ for all $e \ge 4$. Second, we establish a parity-reflection hyperplane theorem: for odd $d$ and any even phase function $f(-u) = f(u)$, all $d^2$ symmetric Weyl--Heisenberg expectations are strictly real and $\Delta_{h_1}\Delta_{h_2}\Delta_{h_3} f(x) = 0$ identically on $2x + h_1 + h_2 + h_3 \equiv 0 \pmod d$, contributing $(d - 1)^3$ reflection cubes; combined with Katz--Deligne monodromy equidistribution and Schur's lemma on $V^{\otimes 2} = \Sym^2 V \oplus \mathbf{1} \oplus \Lambda^2_0 V$, this explains the sharp staircase in $p\,\Xi_p(\ket{\psi_{x^k}})$ jumping from $2$ ($k = 3$, Alltop) to $3$ ($k = 4$, odd $k \ge 5$ with $\SU(k-2)$, and Kloosterman $x^{-1}$ with rank-$4$ $\SL(4)$) to $4$ (even $k \ge 6$ with $\Sp(k-2)$). Third, using a direct maximal-abelian stabilizer-eigenbasis proof valid for every finite abelian group $G$ (without assuming Clifford transitivity), we derive the exact piecewise Stabilizer-Fidelity Parabola strictly sharpening $\Xi_G \ge F_{\mathrm{stab}}^4$ for every $d \ge 2$ and $F \in [1/d, 1)$, proving a dimension-independent $4\log_2(1/\delta)$ magic ceiling for binary support states of density $\delta$ that traps all Paley quadratic-residue states $\ket{\Phi_{Q_p}}$ beneath $4$ bits while the signed Legendre character state $\ket{\chi_p}$ escapes logarithmically via an exact multiplicative scale reduction to the Kloosterman--Bessel fourth moment and $\SU(2)$ Sato--Tate Catalan number $C_2 = 2$. All core algebraic identities are formalized in standalone zero-import Lean~4.36.0 ($32$ theorems, zero \texttt{sorry}, zero \texttt{Classical.choice}) and cross-checked by an AST-audited zero-float exact $\Q$ and cyclotomic $\Z[\zeta_d]$ verifier.
 \end{abstract}
 
 \section{Introduction}
@@ -78,22 +78,22 @@ This exact dictionary immediately revealed two structural boundaries: the Zauner
 The present paper pushes the Gowers--magic dictionary into four deeper mathematical territories---$p$-adic arithmetic, classical exponential-sum moments, Katz--Deligne $\ell$-adic monodromy theory~\cite{Deligne1974,Deligne1980,Katz1988,Katz1990}, and arithmetic combinatorics of Paley and Legendre states~\cite{Paley1933}---yielding four self-contained theorems:
 
 \begin{enumerate}[leftmargin=2em,itemsep=3pt]
-  \item \textbf{Exact Prime and $p$-Adic Multiplicative Quartic Magic \& Two-Line Birch Proof (Theorem~\ref{thm:quartic-padic}).}
-  For every prime $p \ge 5$ and every quartic polynomial $f(x) = c_4 x^4 + c_3 x^3 + c_2 x^2 + c_1 x + c_0 \in \F_p[x]$ with $c_4 \neq 0$, the third finite difference collapses linearly in $x$, yielding the exact coefficient-independent rational formula $\Xi_p(\ket{\psi_f}) = (3p^2 - 3p + 1)/p^3$. Isolating the $h_1 = 0$ slice immediately delivers a two-line elementary proof of Birch's exact cubic fourth-moment identity~\cite{Birch1968}
+  \item \textbf{Exact Prime and $p$-Adic Multiplicative Quartic Magic \& Two-Line Birch-Sum Proof (Theorem~\ref{thm:quartic-padic}).}
+  For every prime $p \ge 5$ and every quartic polynomial $f(x) = c_4 x^4 + c_3 x^3 + c_2 x^2 + c_1 x + c_0 \in \F_p[x]$ with $c_4 \neq 0$, the third finite difference collapses linearly in $x$, yielding the exact coefficient-independent rational formula $\Xi_p(\ket{\psi_f}) = (3p^2 - 3p + 1)/p^3$. Applying the same third-difference orthogonality directly on the $h_1 = 1$ shift slice immediately delivers a two-line elementary proof of the exact cubic exponential-sum fourth-moment identity (the affine-sheaf analogue of Birch's elliptic-curve fourth moment~\cite{Birch1968})
   \[
     \sum_{b \in \F_p} \Bigl|\sum_{x \in \F_p} \omega_p^{a x^3 + b x}\Bigr|^4 \;=\; p^2(2p - 1)
     \qquad (\forall\, p \ge 5,\; a \in \F_p^*),
   \]
-  uniformly across both $p \equiv 1$ and $p \equiv 2 \pmod 3$. Over composite cyclic moduli $\Z_d$, quartic magic factors multiplicatively across coprime prime powers via the Chinese Remainder Theorem, with exact closed forms for every prime power $d = p^e$: $f(p, e)$ for $p \ge 5$ (proving an asymptotic $2\log_2\log_p d$ bit magic loss relative to primes), shifted $f(3, e - 1)$ for $p = 3$ ($e \ge 2$), and an unexpected universal $2$-adic sign-cancellation law $\Xi_8 = 3/4$ and $\Xi_{2^e} = (e^2 - 7e + 26)/2^e$ for all $e \ge 4$ (producing exact values such as $\Xi_{32} = 1/2$, i.e.\ $M_2 = 1$ bit).
+  uniformly across both $p \equiv 1$ and $p \equiv 2 \pmod 3$. Over composite cyclic moduli $\Z_d$, quartic magic factors multiplicatively across coprime prime powers via the Chinese Remainder Theorem, with exact closed forms for every prime power $d = p^e$: $f(p, e)$ for $p \ge 5$ (giving $d\,\Xi_{p^e} = \frac{1}{2}(1 - 1/p)^2(\log_p d)^2(1 + O(1/e))$, an asymptotic $2\log_2\log_p d$ bit magic loss relative to primes), shifted $f(3, e - 1)$ for $p = 3$ ($e \ge 2$), and an unexpected universal $2$-adic sign-cancellation law $\Xi_8 = 3/4$ and $\Xi_{2^e} = (e^2 - 7e + 26)/2^e$ for all $e \ge 4$ (producing exact values such as $\Xi_{32} = 1/2$, i.e.\ $M_2 = 1$ bit).
 
   \item \textbf{Parity-Reflection Hyperplane Identity \& Katz--Deligne Monodromy Staircase (Theorem~\ref{thm:katz-monodromy}).}
-  For any odd $d$ and any even state $\psi(-x) = \psi(x)$ on $\Z_d$, every symmetric Weyl--Heisenberg expectation $\bra{\psi}\omega_d^{2^{-1}ab} X^a Z^b\ket{\psi}$ is strictly real, and every even phase function satisfies $\Delta_{h_1}\Delta_{h_2}\Delta_{h_3} f(x) = 0$ identically on the reflection hyperplane $2x + h_1 + h_2 + h_3 \equiv 0 \pmod d$, contributing $(d - 1)^3$ reflection cubes on top of the $d(3d^2 - 3d + 1)$ trivial cubes (total $4d^3 - 6d^2 + 4d - 1$). Viewing each nonzero shift $a \in \F_p^*$ through the centered polynomial $g_a(y - a/2) = (y + a/2)^k - (y - a/2)^k$ explains the parity bifurcation in Katz--Deligne monodromy: even $k \ge 4$ makes $g_a(y - a/2)$ odd and self-dual with geometric monodromy $\Sp(k-2)$, while odd $k \ge 5$ makes $g_a(y - a/2)$ even and non-self-dual with monodromy $\SL(k-2)$. By Schur's lemma on $V^{\otimes 2}$, $\dim\End_{\SU(N)}(V^{\otimes 2}) = \dim\End_{\USp(2)}(V^{\otimes 2}) = 2$, whereas for $g \ge 2$ the primitive $2$-form space $\Lambda^2_0 V \neq 0$ yields $\dim\End_{\USp(2g)}(V^{\otimes 2}) = 3$. This produces the exact asymptotic staircase $p\,\Xi_p(\ket{\psi_{x^k}}) \to 2$ ($k = 3$), $3$ ($k = 4$, odd $k \ge 5$, and Kloosterman $x^{-1}$), and $4$ (even $k \ge 6$).
+  For any odd $d$ and any even state $\psi(-x) = \psi(x)$ on $\Z_d$, every symmetric Weyl--Heisenberg expectation $\bra{\psi}\omega_d^{2^{-1}ab} X^a Z^b\ket{\psi}$ is strictly real, and every even phase function satisfies $\Delta_{h_1}\Delta_{h_2}\Delta_{h_3} f(x) = 0$ identically on the reflection hyperplane $2x + h_1 + h_2 + h_3 \equiv 0 \pmod d$, contributing $(d - 1)^3$ reflection cubes on top of the $d(3d^2 - 3d + 1)$ trivial cubes (total $4d^3 - 6d^2 + 4d - 1$). Viewing each nonzero shift $a \in \F_p^*$ through the centered polynomial $g_a(y - a/2) = (y + a/2)^k - (y - a/2)^k$ explains the parity bifurcation in Katz--Deligne monodromy: even $k \ge 4$ makes $g_a(y - a/2)$ odd and self-dual with geometric monodromy $\Sp(k-2)$, while odd $k \ge 5$ makes $g_a(y - a/2)$ even and non-self-dual with monodromy $\SL(k-2)$. By Schur's lemma on $V^{\otimes 2}$, $\dim\End_{\SU(N)}(V^{\otimes 2}) = \dim\End_{\USp(2)}(V^{\otimes 2}) = 2$, whereas for $g \ge 2$ the primitive $2$-form space $\Lambda^2_0 V \neq 0$ yields $\dim\End_{\USp(2g)}(V^{\otimes 2}) = 3$. This produces the exact asymptotic staircase $p\,\Xi_p(\ket{\psi_{x^k}}) \to 2$ ($k = 3$), $3$ ($k = 4$, odd $k \ge 5$, and Kloosterman $x^{-1}$ via rank-$4$ $\SL(4)$ monodromy), and $4$ (even $k \ge 6$).
 
   \item \textbf{Exact Stabilizer-Fidelity Parabola \& Dimension-Independent Binary Density Ceiling (Theorem~\ref{thm:fidelity-parabola}).}
-  Monotonicity $U^1 \le U^3$ implies $\Xi_G(\ket{\psi}) \ge F_{\mathrm{stab}}(\ket{\psi})^4$ for every pure state and stabilizer fidelity $F_{\mathrm{stab}} = \max_{\ket{\phi}\in\STAB}|\braket{\phi}{\psi}|^2$, immediately yielding the dimension-independent density ceiling $M_2(\ket{\Phi_S}) \le 4\log_2(1/\delta)$ for every binary subset state $\ket{\Phi_S}$ of density $\delta = |S|/|G|$ (no density-$1/2$ binary state can ever exceed $4$ bits of magic in any dimension $d$). Combining Clifford invariance with the exact minimal computational purity $P_{\min}(d, F) = F^2 + (1 - F)^2/(d - 1)$ and a self-contained derivation of the Zauner Stability Parabola yields a piecewise bound $\Xi_{\mathrm{LB}}(d, F)$ that strictly sharpens $F^4$ for every $d \ge 2$ and every $F \in [1/d, 1)$.
+  Working directly in the joint eigenbasis of a maximal abelian (Lagrangian) stabilizer subgroup $\mathcal{L}$---avoiding Clifford transitivity, which fails on non-elementary groups such as $\Z_4$ and $\Z_9$---we establish $\Xi_G(\ket{\psi}) \ge F_{\mathrm{stab}}(\ket{\psi})^4$ for every finite abelian group $G$, pure state $\ket{\psi} \in \C^G$, and stabilizer fidelity $F_{\mathrm{stab}} = \max_{\ket{\phi}\in\STAB(G)}|\braket{\phi}{\psi}|^2$, immediately yielding the dimension-independent density ceiling $M_2(\ket{\Phi_S}) \le 4\log_2(1/\delta)$ for every binary subset state $\ket{\Phi_S}$ of density $\delta = |S|/|G|$ (no density-$1/2$ binary state can ever exceed $4$ bits of magic in any dimension $d$). Combining the exact minimal $\mathcal{L}$-basis purity $P_{\min}(d, F) = F^2 + (1 - F)^2/(d - 1)$ with a generalized Zauner Stability Parabola yields a piecewise bound $\Xi_{\mathrm{LB}}(d, F)$ that strictly sharpens $F^4$ for every $d \ge 2$ and every $F \in [1/d, 1)$.
 
-  \item \textbf{Paley Quadratic-Residue Trap \& Exact Legendre--Sali\'e Scale Reduction (Theorem~\ref{thm:paley-legendre}).}
-  Every Paley quadratic-residue state $\ket{\Phi_{Q_p}}$ ($|Q_p| = (p-1)/2$) is strictly trapped below $4\log_2(2p/(p-1)) \to 4$ bits (with exact planar Singer identity $C_3(Q_7) = 21$ and $C_3(Q_{11}) = 125 \implies M_2(\ket{\Phi_{Q_{11}}}) = \log_2 5$). By contrast, replacing $\{0,1\}$ amplitudes with the signed Legendre character $\ket{\chi_p}$ collapses the full $p$-slice magic sum by multiplicative scale invariance $x \mapsto a x$ to $S_\chi(p) = (p-1)(p^2 - 3p + 3 + E_1(p))$, expressing $M_2(\ket{\chi_p})$ directly through the fourth moment $E_1(p)$ of Legendre--Sali\'e exponential sums and the $\SU(2)$ Sato--Tate Catalan number $C_2 = 2$, yielding $p\,\Xi_p(\ket{\chi_p}) \to 3$ and unbounded magic $M_2(\ket{\chi_p}) = \log_2 p - \log_2 3 + o(1)$.
+  \item \textbf{Paley Quadratic-Residue Trap \& Exact Kloosterman--Bessel Scale Reduction (Theorem~\ref{thm:paley-legendre}).}
+  Every Paley quadratic-residue state $\ket{\Phi_{Q_p}}$ ($|Q_p| = (p-1)/2$) is strictly trapped below $4\log_2(2p/(p-1)) \to 4$ bits (with exact planar Singer identity $C_3(Q_7) = 21$ and $C_3(Q_{11}) = 125 \implies M_2(\ket{\Phi_{Q_{11}}}) = \log_2 5$). By contrast, replacing $\{0,1\}$ amplitudes with the signed Legendre character $\ket{\chi_p}$ collapses the full $p$-slice magic sum by multiplicative scale invariance $x \mapsto a x$ to $S_\chi(p) = (p-1)(p^2 - 3p + 3 + E_1(p))$, expressing $M_2(\ket{\chi_p})$ directly through the fourth moment $E_1(p)$ of Kloosterman--Bessel exponential sums and the $\SU(2)$ Sato--Tate Catalan number $C_2 = 2$, yielding $p\,\Xi_p(\ket{\chi_p}) \to 3$ and unbounded magic $M_2(\ket{\chi_p}) = \log_2 p - \log_2 3 + o(1)$.
 \end{enumerate}
 
 All proofs below are completely self-contained from first principles. Independent formal verification in standalone zero-import Lean~4.36.0 ($32$ theorems, zero \texttt{sorry}, zero \texttt{Classical.choice}) and an AST-audited zero-float exact $\Q$ and cyclotomic $\Z[\zeta_d]$ suite are summarized in Section~\ref{sec:verification}, followed by three concrete open problems in Section~\ref{sec:open-problems}.
@@ -154,7 +154,7 @@ Observe that $\bra{\psi} X^a Z^b \ket{\psi} = \sum_{x \in \Z_d} \psi(x+a)^* \psi
   \;=\;
   \sum_{x_1+x_2 \equiv x_3+x_4} \psi_a(x_1)\psi_a(x_2)\psi_a(x_3)^*\psi_a(x_4)^*.
 \]
-Re-indexing $x_1 = x$, $x_3 = x + h_2$, $x_4 = x + h_3$, $x_2 = x + h_2 + h_3$, and $a = h_1$ yields~\eqref{eq:u3-parseval}, and substituting $\psi(x) = d^{-1/2}\omega_d^{f(x)}$ immediately gives~\eqref{eq:phase-u3}.
+Re-indexing $x_1 = x$, $x_3 = x + h_2$, $x_4 = x + h_3$, $x_2 = x + h_2 + h_3$, and $a = h_1$ yields~\eqref{eq:u3-parseval}. Substituting $\psi(x) = d^{-1/2}\omega_d^{f(x)}$ yields $d^{-4}\sum \omega_d^{-\Delta_{h_1}\Delta_{h_2}\Delta_{h_3} f(x)}$; since $\Xi_d(\ket{\psi_f})$ is strictly real, taking complex conjugates gives~\eqref{eq:phase-u3}.
 \end{proof}
 
 \section{Exact Prime and \texorpdfstring{$p$}{p}-Adic Multiplicative Quartic Magic and Two-Line Birch Proof}
@@ -215,7 +215,15 @@ Let $d \ge 2$ and let $\ket{\psi_f} = d^{-1/2} \sum_{x \in \Z_d} \omega_d^{f(x)}
   \end{equation}
   Then:
   \begin{enumerate}[label=(\roman*),leftmargin=1.8em,itemsep=2pt]
-    \item For every prime $p \ge 5$ and every $e \ge 1$, $\Xi_{p^e}(\ket{\psi_{x^4}}) = f(p, e)$. Consequently, $d\,\Xi_{p^e}(\ket{\psi_{x^4}}) = \frac{e^2}{2}(1 + O(1/e)) = \frac{1}{2}(\log_p d)^2(1 + o(1))$, causing an asymptotic $2\log_2\log_p d$ bit magic deficit relative to prime dimensions.
+    \item For every prime $p \ge 5$ and every $e \ge 1$, $\Xi_{p^e}(\ket{\psi_{x^4}}) = f(p, e)$. Expanding $p^e f(p, e)$ gives the exact identity
+    \begin{align*}
+      d\,\Xi_{p^e}(\ket{\psi_{x^4}})
+      &\;=\;
+      \frac{1}{2}\!\left(1 - \frac{1}{p}\right)^{\!2} e^2 + \frac{(p - 1)(3p - 1)}{2p^2}\, e + 1\\
+      &\;=\;
+      \frac{1}{2}\!\left(1 - \frac{1}{p}\right)^{\!2} (\log_p d)^2\bigl(1 + O(1/e)\bigr),
+    \end{align*}
+    causing an asymptotic $2\log_2\log_p d + 2\log_2(1 - 1/p) - \log_2 6 + o(1)$ bit magic deficit relative to prime dimensions.
     \item For $p = 3$, $\Xi_3(\ket{\psi_{x^4}}) = 1$ (stabilizer state) and $\Xi_{3^e}(\ket{\psi_{x^4}}) = f(3, e - 1)$ for every $e \ge 2$ (e.g.\ $\Xi_9 = 19/27$, $\Xi_{27} = 11/27$, $\Xi_{81} = 17/81$).
     \item \textbf{Universal $2$-adic sign-cancellation law.} For $p = 2$, $\Xi_2(\ket{\psi_{x^4}}) = \Xi_4(\ket{\psi_{x^4}}) = 1$, $\Xi_8(\ket{\psi_{x^4}}) = 3/4$, and for every $e \ge 4$,
     \begin{equation}
@@ -324,7 +332,7 @@ $40 = 8\cdot 5$ & CRT $\Xi_8 f(5,1)$ & $183/500$ & $64 = 2^6$ & $2$-adic ($e=6$)
 \begin{figure}[t]
   \centering
   \includegraphics[width=0.98\textwidth]{fig2_padic_quartic_magic.png}
-  \caption{\textbf{Exact $p$-adic multiplicative quartic magic and $2$-adic sign-cancellation anomaly.} Left: scaled quartic sum $d\,\Xi_d(\ket{\psi_{x^4}})$ versus exponent $e$ for $p \in \{2, 3, 5, 7, 11\}$, displaying the quadratic $e^2/2$ prime-power growth for $p \ge 5$, the shifted $3$-adic curve $f(3, e - 1)$, and the exact $2$-adic sign-cancellation dip $(e^2 - 7e + 26)$ below the unsigned count $(e^2 - e + 2)$ (including $\Xi_8 = 3/4$ and $\Xi_{32} = 1/2$). Right: stabilizer R\'enyi magic $M_2(\ket{\psi_{x^4}})$ versus $\log_2 d$ across primes, square-free semiprimes, and prime powers.}
+  \caption{\textbf{Exact $p$-adic multiplicative quartic magic and $2$-adic sign-cancellation anomaly.} Left: scaled quartic sum $d\,\Xi_d(\ket{\psi_{x^4}})$ versus exponent $e$ for $p \in \{2, 3, 5, 7, 11\}$, displaying the exact quadratic $\frac{1}{2}(1-1/p)^2 e^2$ prime-power growth for $p \ge 5$, the shifted $3$-adic curve $f(3, e - 1)$, and the exact $2$-adic sign-cancellation dip $(e^2 - 7e + 26)$ below the unsigned count $(e^2 - e + 2)$ (including $\Xi_8 = 3/4$ and $\Xi_{32} = 1/2$). Right: stabilizer R\'enyi magic $M_2(\ket{\psi_{x^4}})$ versus $\log_2 d$ across primes, square-free semiprimes, and prime powers.}
   \label{fig:padic}
 \end{figure}
 
@@ -353,7 +361,7 @@ Let $d \ge 3$ be odd and let $2^{-1} = (d+1)/2 \in \Z_d$.
     2x + h_1 + h_2 + h_3 \;\equiv\; 0 \pmod d,
     \label{eq:reflection-hyperplane}
   \end{equation}
-  the third finite difference vanishes identically: $\Delta_{h_1}\Delta_{h_2}\Delta_{h_3} f(x) = 0$. Consequently, the union of the trivial cubes ($h_1 h_2 h_3 = 0$) and the reflection hyperplane~\eqref{eq:reflection-hyperplane} always contributes at least
+  the third finite difference vanishes identically: $\Delta_{h_1}\Delta_{h_2}\Delta_{h_3} f(x) = 0$. Consequently, the union of the trivial cubes ($0 \in \{h_1, h_2, h_3\}$) and the reflection hyperplane~\eqref{eq:reflection-hyperplane} always contributes at least
   \begin{equation}
     d(3d^2 - 3d + 1) + (d - 1)^3 \;=\; 4d^3 - 6d^2 + 4d - 1
     \label{eq:symplectic-cube-count}
@@ -372,7 +380,7 @@ Let $d \ge 3$ be odd and let $2^{-1} = (d+1)/2 \in \Z_d$.
   where $g_{k,a}(y) := (y + 2^{-1} a)^k - (y - 2^{-1} a)^k \in \F_p[y]$ has exact degree $k - 1$. Then:
   \begin{enumerate}[label=(\roman*),leftmargin=1.8em,itemsep=2pt]
     \item $g_{k,a}(-y) = -g_{k,a}(y)$ (odd polynomial) whenever $k$ is even, forcing $S_{k,a}(b) \in \R$ for all $b \in \F_p$, whereas $g_{k,a}(-y) = g_{k,a}(y)$ (even polynomial) whenever $k$ is odd.
-    \item By Deligne--Katz equidistribution~\cite{Deligne1980,Katz1988,Katz1990} for the rank-$(k-2)$ Fourier Artin--Schreier sheaf $\mathcal{F}_{k,a}$ associated to $S_{k,a}(b)$ (with geometric monodromy $G_{\mathrm{geom}} = \SL(k-2)$ for odd $k \ge 5$ and $G_{\mathrm{geom}} = \Sp(k-2)$ for even $k \ge 4$), the fourth moment converges as $p \to \infty$ to $1 + \dim\End_{K}(V^{\otimes 2})$, where $K$ is the maximal compact subgroup of $G_{\mathrm{geom}}$ and $V$ is its standard representation:
+    \item By Deligne--Katz equidistribution~\cite{Deligne1980,Katz1988,Katz1990} for the rank-$(k-2)$ Fourier Artin--Schreier sheaf $\mathcal{F}_{k,a}$ associated to $S_{k,a}(b)$ (with geometric monodromy $G_{\mathrm{geom}} = \SL(k-2)$ for odd $k \ge 5$ and $G_{\mathrm{geom}} = \Sp(k-2)$ for even $k \ge 4$ once $p > 2k - 3$), the fourth moment converges as $p \to \infty$ to $1 + \dim\End_{K}(V^{\otimes 2})$, where $K$ is the maximal compact subgroup of $G_{\mathrm{geom}}$ and $V$ is its standard representation:
     \begin{equation}
       \lim_{p \to \infty} p\,\Xi_p(\ket{\psi_{x^k}})
       \;=\;
@@ -384,7 +392,7 @@ Let $d \ge 3$ be odd and let $2^{-1} = (d+1)/2 \in \Z_d$.
       \end{cases}
       \label{eq:katz-staircase}
     \end{equation}
-    Similarly, the Kloosterman phase state $\ket{\psi_{x^{-1}}}$ ($f(x) = x^{-1}$ for $x \in \F_p^*$, $f(0) = 0$) has rank-$2$ $\SL(2)$ monodromy~\cite{Katz1988} on every $a \in \F_p^*$ and satisfies $p\,\Xi_p(\ket{\psi_{x^{-1}}}) \to 1 + 2 = 3$.
+    Similarly, the Kloosterman inverse-phase state $\ket{\psi_{x^{-1}}}$ ($f(x) = x^{-1}$ for $x \in \F_p^*$, $f(0) = 0$) produces on every shift $a \in \F_p^*$ a non-self-dual rank-$4$ Fourier sheaf with connected geometric monodromy $\SL(4)$, hence still satisfies $p\,\Xi_p(\ket{\psi_{x^{-1}}}) \to 1 + \dim\End_{\SU(4)}(V^{\otimes 2}) = 3$.
   \end{enumerate}
 \end{enumerate}
 \end{theorem}
@@ -414,16 +422,16 @@ Taking the complex conjugate and re-indexing $y \mapsto -y$, then applying evenn
   x + h_1 + h_3 &\equiv -(x + h_2), &
   x + h_2 + h_3 &\equiv -(x + h_1).
 \end{align*}
-Because $f(-u) = f(u)$ and each pair carries opposite signs in $\Delta_{h_1}\Delta_{h_2}\Delta_{h_3} f(x)$, all four pairs cancel identically, giving $\Delta_{h_1}\Delta_{h_2}\Delta_{h_3} f(x) = 0$. There are $d(d^3 - (d-1)^3) = d(3d^2 - 3d + 1)$ trivial cubes with $h_1 h_2 h_3 = 0$. For each of the $(d-1)^3$ triples with $h_1, h_2, h_3 \neq 0$, the equation $2x + h_1 + h_2 + h_3 \equiv 0 \pmod d$ has the unique solution $x \equiv -2^{-1}(h_1 + h_2 + h_3) \pmod d$, adding $(d-1)^3$ disjoint unit-phase cubes and giving total $d(3d^2 - 3d + 1) + (d - 1)^3 = 4d^3 - 6d^2 + 4d - 1$.
+Because $f(-u) = f(u)$ and each pair carries opposite signs in $\Delta_{h_1}\Delta_{h_2}\Delta_{h_3} f(x)$, all four pairs cancel identically, giving $\Delta_{h_1}\Delta_{h_2}\Delta_{h_3} f(x) = 0$. There are $d(d^3 - (d-1)^3) = d(3d^2 - 3d + 1)$ trivial cubes with $0 \in \{h_1, h_2, h_3\}$. For each of the $(d-1)^3$ triples with $h_1, h_2, h_3 \in \Z_d \setminus \{0\}$, the equation $2x + h_1 + h_2 + h_3 \equiv 0 \pmod d$ has the unique solution $x \equiv -2^{-1}(h_1 + h_2 + h_3) \pmod d$, adding $(d-1)^3$ disjoint unit-phase cubes and giving total $d(3d^2 - 3d + 1) + (d - 1)^3 = 4d^3 - 6d^2 + 4d - 1$.
 
 \textbf{Part (c).} Applying Lemma~\ref{lem:u3-magic} and substituting $x = y - 2^{-1} a$ in each $a \in \F_p^*$ slice yields~\eqref{eq:katz-slice}, where the $a = 0$ slice contributes $1$. For $g_{k,a}(y) = (y + 2^{-1}a)^k - (y - 2^{-1}a)^k$, expanding by the binomial theorem gives $g_{k,a}(y) = 2\sum_{j \ge 0} \binom{k}{2j+1} (2^{-1}a)^{2j+1} y^{k - 1 - 2j}$, whose leading term is $k a y^{k - 1}$ (nonzero for $p > k$ and $a \neq 0$) and whose parity satisfies $g_{k,a}(-y) = (-1)^{k-1} g_{k,a}(y)$, proving~(i).
 
-For~(ii), at $k = 3$ the polynomial $g_{3,a}(y) = 3 a y^2 + \frac{1}{4} a^3$ is quadratic, so the Gauss sum has exact modulus $|S_{3,a}(b)| = 1$ for all $b \in \F_p$, yielding $p\,\Xi_p = 1 + (p-1)/p = 2 - 1/p \to 2$. At $k = 4$, Theorem~\ref{thm:quartic-padic}(a) gives $p\,\Xi_p = 3 - 3/p + 1/p^2 \to 3$ unconditionally. For $k \ge 5$ and $p > k$, the Artin--Schreier polynomial $g_{k,a}(y)$ has degree $k - 1 \ge 4$ coprime to $p$; by Katz's monodromy theorem for polynomial Fourier transforms~\cite[Ch.~7, Theorem~7.9.6]{Katz1990}, the smooth rank-$(k-2)$ $\ell$-adic Fourier sheaf $\mathcal{F}_{k,a}$ on $\mathbb{A}^1_{\F_p}$ is pure of weight $0$ (after normalization by $p^{-1/2}$) and satisfies:
+For~(ii), at $k = 3$ the polynomial $g_{3,a}(y) = 3 a y^2 + \frac{1}{4} a^3$ is quadratic, so the Gauss sum has exact modulus $|S_{3,a}(b)| = 1$ for all $b \in \F_p$, yielding $p\,\Xi_p = 1 + (p-1)/p = 2 - 1/p \to 2$. At $k = 4$, Theorem~\ref{thm:quartic-padic}(a) gives $p\,\Xi_p = 3 - 3/p + 1/p^2 \to 3$ unconditionally. For $k \ge 5$ and $p > 2k - 3$ (excluding small-characteristic finite primitive subgroups), the Artin--Schreier polynomial $g_{k,a}(y)$ has degree $k - 1 \ge 4$ coprime to $p$ and vanishing second-highest coefficient $y^{k-2}$, so by Katz's monodromy theorem for polynomial Fourier transforms~\cite[Ch.~7, Theorem~7.9.6]{Katz1990}, the smooth rank-$(k-2)$ $\ell$-adic Fourier sheaf $\mathcal{F}_{k,a}$ on $\mathbb{A}^1_{\F_p}$ is pure of weight $0$ (after normalization by $p^{-1/2}$), has geometrically trivial determinant, and satisfies:
 \begin{itemize}[leftmargin=1.6em,itemsep=2pt]
   \item If $k \ge 5$ is \emph{odd}, $g_{k,a}(y)$ is an even polynomial (hence neither odd nor a translate of an odd polynomial when $k \ge 5$), so $\mathcal{F}_{k,a}$ is not self-dual and has geometric monodromy $G_{\mathrm{geom}} = \SL(k - 2)$ (maximal compact form $K = \SU(k - 2)$).
   \item If $k \ge 6$ is \emph{even}, $g_{k,a}(y)$ is strictly odd of degree $k - 1 \ge 5$, so $\mathcal{F}_{k,a}$ is symplectically self-dual with geometric monodromy $G_{\mathrm{geom}} = \Sp(k - 2)$ (maximal compact form $K = \USp(k - 2)$ of rank $2g = k - 2 \ge 4$).
 \end{itemize}
-By Deligne's equidistribution theorem~\cite{Deligne1980} (see~\cite[Ch.~3]{Katz1988}), as $p \to \infty$ the fourth moment $p^{-1}\sum_{b \in \F_p} |S_{k,a}(b)|^4$ converges uniformly over $a \in \F_p^*$ to the Haar fourth trace moment
+Because $|\Tr(U)|^4$ is strictly invariant under unit-modulus scalar twists $U \mapsto \alpha U$ ($|\alpha| = 1$), any scalar quotient between arithmetic and geometric monodromy $G_{\mathrm{arith}}/G_{\mathrm{geom}}$ leaves the fourth moment unchanged. By Deligne's equidistribution theorem~\cite{Deligne1980} (see~\cite[Ch.~3]{Katz1988}), as $p \to \infty$ the fourth moment $p^{-1}\sum_{b \in \F_p} |S_{k,a}(b)|^4$ converges uniformly over $a \in \F_p^*$ to the Haar fourth trace moment
 \[
   \int_K |\Tr(U)|^4\,d\mu_K(U) \;=\; \dim\End_K(V^{\otimes 2})
 \]
@@ -433,49 +441,49 @@ by Peter--Weyl and Schur's lemma, since $|\Tr(U)|^4 = \chi_{V^{\otimes 2}}(U)\,\
   \item For $K = \USp(2)$ ($g = 1$, $k = 4$): $\dim V = 2$, so $\Lambda^2(V) \cong \mathbf{1}$ is one-dimensional and $V^{\otimes 2} = \Sym^2(V) \oplus \mathbf{1}$ has two irreducibles, giving $\dim\End_{\USp(2)}(V^{\otimes 2}) = 2$.
   \item For $K = \USp(2g)$ ($2g = k - 2 \ge 4$, even $k \ge 6$): the invariant symplectic form spans $\mathbf{1} \subset \Lambda^2(V)$, while its orthogonal complement $\Lambda^2_0(V)$ (primitive $2$-forms) has dimension $\binom{2g}{2} - 1 \ge 5 > 0$ and is irreducible; thus $V^{\otimes 2} = \Sym^2(V) \oplus \mathbf{1} \oplus \Lambda^2_0(V)$ has \emph{three} distinct irreducibles, giving $\dim\End_{\USp(2g)}(V^{\otimes 2}) = 1^2 + 1^2 + 1^2 = 3$.
 \end{itemize}
-Adding the $a = 0$ slice ($+1$) yields~\eqref{eq:katz-staircase}. Finally, for the Kloosterman phase $f(x) = x^{-1}$, each shift $a \in \F_p^*$ gives $(x+a)^{-1} - x^{-1} = -a/(x(x+a))$, whose linear exponential sum is a classical twisted Kloosterman/Birch-type family with rank-$2$ $\SL(2)$ monodromy~\cite{Katz1988} (up to $O(1/p)$ contribution from the poles $x \in \{0, -a\}$), giving $1 + \dim\End_{\SU(2)}(V^{\otimes 2}) = 3$.
+Adding the $a = 0$ slice ($+1$) yields~\eqref{eq:katz-staircase}. Finally, for the Kloosterman inverse phase $f(x) = x^{-1}$ ($f(0) = 0$), each shift $a \in \F_p^*$ has difference $(x+a)^{-1} - x^{-1} = -a/(x(x+a))$ for $x \notin \{0, -a\}$. On $U = \mathbb{P}^1 \setminus \{0, -a, \infty\}$ ($\chi_c(U) = -1$), the phase $\phi_b(x) = -a/(x(x+a)) + b x$ has three simple poles (at $0, -a, \infty$) with Swan conductors $1, 1, 1$ for $b \neq 0$, so by the Grothendieck--Ogg--Shafarevich formula the associated Fourier Artin--Schreier sheaf $\mathcal{H}_a$ has rank $-\chi_c(U) + 3 = 4$ (matching the quartic critical-point equation $b x^2(x+a)^2 + a(2x+a) = 0$). Shifting $x = y - 2^{-1} a$ turns $-a/(x(x+a))$ into the even function $-a/(y^2 - 4^{-1}a^2)$, so $\mathcal{H}_a$ is non-self-dual and irreducible of rank $4$ (with local slope decomposition $1 + 3$ at $b = 0$ and $2 + 2$ at $b = \infty$, yielding connected geometric monodromy $\SL(4)$~\cite{Katz1988,Katz1990}). The two missing pole points $x \in \{0, -a\}$ perturb each normalized sum by $O(p^{-1/2})$, contributing at most $O(p^{-1/2})$ to the fourth moment by H\"older's inequality, so $p\,\Xi_p(\ket{\psi_{x^{-1}}}) \to 1 + \dim\End_{\SU(4)}(V^{\otimes 2}) = 3$.
 \end{proof}
 
 \begin{figure}[t]
   \centering
   \includegraphics[width=0.92\textwidth]{fig1_katz_monodromy_staircase.png}
-  \caption{\textbf{Katz--Deligne monodromy staircase of phase-state stabilizer magic.} Scaled stabilizer sum $p\,\Xi_p(\ket{\psi_f})$ across primes $19 \le p \le 127$ for monomial phases $x^k$ ($k = 3, \dots, 8$) and the Kloosterman inverse phase $x^{-1}$. The curves cleanly separate into the three exact representation-theoretic plateaus $2$ (Alltop $k=3$), $3$ (quartic $k=4$, odd $k \in \{5, 7\}$ with $\SU(k-2)$, and Kloosterman with $\SL(2)$), and $4$ (even $k \in \{6, 8\}$ with symplectic monodromy $\Sp(k-2)$), with a finite-$p$ subgroup resonance at $p = 43$ where $7 \mid (p-1)$.}
+  \caption{\textbf{Katz--Deligne monodromy staircase of phase-state stabilizer magic.} Scaled stabilizer sum $p\,\Xi_p(\ket{\psi_f})$ across primes $19 \le p \le 127$ for monomial phases $x^k$ ($k = 3, \dots, 8$) and the Kloosterman inverse phase $x^{-1}$. The curves cleanly separate into the three exact representation-theoretic plateaus $2$ (Alltop $k=3$), $3$ (quartic $k=4$, odd $k \in \{5, 7\}$ with $\SU(k-2)$, and Kloosterman with rank-$4$ $\SL(4)$), and $4$ (even $k \in \{6, 8\}$ with symplectic monodromy $\Sp(k-2)$), with a finite-$p$ subgroup resonance of $k = 7$ at $p = 43$ where $7 \mid (p-1)$.}
   \label{fig:katz}
 \end{figure}
 
 \begin{remark}[Reconciling $k = 4$ with Even $k \ge 6$ and Galois Fixed-Field Structure]
-At $k = 4$, Lemma~\ref{lem:delta3-poly} gives $\Delta_{h_1}\Delta_{h_2}\Delta_{h_3}(x^4) = 12 h_1 h_2 h_3 (2x + h_1 + h_2 + h_3)$, so the reflection hyperplane~\eqref{eq:reflection-hyperplane} is \emph{the entire non-trivial zero locus}; for fixed $(h_1, h_2, h_3)$ with $h_1 h_2 h_3 \neq 0$, the remaining $p - 1$ points $x$ cancel the reflection point $+1$ identically to $0$, leaving only the $3p^2 - 3p + 1$ trivial cubes ($p\,\Xi_p \to 3$). For even $k \ge 6$, by contrast, $\Delta^3(x^k)$ has degree $k - 3 \ge 3$ in $x$, so the $(p-1)^3$ reflection cubes on $2x + h_1 + h_2 + h_3 = 0$ no longer cancel against a uniform linear progression over the remaining $p - 1$ values of $x$, surviving as the exact extra $+1$ contribution that raises $p\,\Xi_p$ from $3$ to $4$---the combinatorial shadow of $\Lambda^2_0 V \neq 0$ in $\USp(k-2)$. Furthermore, rescaling $(x, h_1, h_2, h_3) \mapsto (c x, c h_1, c h_2, c h_3)$ ($c \in \F_p^*$) multiplies $\Delta^3(x^k)$ by $c^k$, so $\Xi_p(\ket{\psi_{x^k}})$ always lies in the real Galois fixed subfield $\Q(\zeta_p)^{\langle (\F_p^*)^k, -1 \rangle}$; in particular, $\Xi_p(\ket{\psi_{x^k}}) \in \Q$ is strictly rational whenever $\langle (\F_p^*)^k, -1 \rangle = \F_p^*$ (and unconditionally for the Kloosterman state $\ket{\psi_{x^{-1}}}$), whereas at $(p, k) = (7, 6)$ it is an exact degree-$3$ real cyclotomic number in $\Q(\zeta_7)^+$.
+At $k = 4$, Lemma~\ref{lem:delta3-poly} gives $\Delta_{h_1}\Delta_{h_2}\Delta_{h_3}(x^4) = 12 h_1 h_2 h_3 (2x + h_1 + h_2 + h_3)$, so the reflection hyperplane~\eqref{eq:reflection-hyperplane} is \emph{the entire non-trivial zero locus}; for fixed $(h_1, h_2, h_3) \in (\F_p^*)^3$, the remaining $p - 1$ points $x$ cancel the reflection point $+1$ identically to $0$, leaving only the $3p^2 - 3p + 1$ trivial cubes ($p\,\Xi_p \to 3$). For even $k \ge 6$, by contrast, $\Delta^3(x^k)$ has degree $k - 3 \ge 3$ in $x$, so the $(p-1)^3$ reflection cubes on $2x + h_1 + h_2 + h_3 = 0$ no longer cancel against a uniform linear progression over the remaining $p - 1$ values of $x$, surviving as the exact extra $+1$ contribution that raises $p\,\Xi_p$ from $3$ to $4$---the combinatorial shadow of $\Lambda^2_0 V \neq 0$ in $\USp(k-2)$. Furthermore, rescaling $(x, h_1, h_2, h_3) \mapsto (c x, c h_1, c h_2, c h_3)$ ($c \in \F_p^*$) multiplies $\Delta^3(x^k)$ by $c^k$, so $\Xi_p(\ket{\psi_{x^k}})$ always lies in the real Galois fixed subfield $\Q(\zeta_p)^{\langle (\F_p^*)^k, -1 \rangle}$; in particular, $\Xi_p(\ket{\psi_{x^k}}) \in \Q$ is strictly rational whenever $\langle (\F_p^*)^k, -1 \rangle = \F_p^*$ (and unconditionally for the Kloosterman state $\ket{\psi_{x^{-1}}}$), whereas at $(p, k) = (7, 6)$ it is an exact degree-$3$ real cyclotomic number in $\Q(\zeta_7)^+$.
 \end{remark}
 
 \section{Exact Stabilizer-Fidelity Parabola and Dimension-Independent Binary Density Barrier}
 \label{sec:fidelity-parabola}
 
-We next turn from phase states to arbitrary pure states $\ket{\psi} \in \C^G$ and binary subset states $\ket{\Phi_S} = |S|^{-1/2}\sum_{x \in S} \ket{x}$, establishing a sharp fidelity-versus-magic trade-off that strictly improves the Gowers $U^1 \le U^3$ inequality everywhere on $[1/d, 1)$.
+We next turn from phase states to arbitrary pure states $\ket{\psi} \in \C^G$ and binary subset states $\ket{\Phi_S} = |S|^{-1/2}\sum_{x \in S} \ket{x}$ on an arbitrary finite abelian group $G$ of order $d \ge 2$. Let $\mathcal{W}_G := \{D_{a,b} : (a,b) \in G \times \widehat{G}\}$ denote a set of $d^2$ projective Weyl--Heisenberg displacement operators ($D_{a,b}\ket{x} = \chi_b(x)\ket{x+a}$), forming an orthogonal operator basis with $\Tr(D_{a,b}^\dagger D_{a',b'}) = d\,\delta_{a,a'}\delta_{b,b'}$. A \emph{maximal abelian (Lagrangian) stabilizer subgroup} $\mathcal{L} \subset \mathcal{W}_G$ is a set of $d$ mutually commuting displacement operators (forming an abelian subgroup of order $d$ modulo scalar phases, containing $I = D_{0,0}$); its $d$ simultaneous eigenstates $\{\ket{\phi_\chi} : \chi \in \widehat{\mathcal{L}}\}$ form an orthonormal basis of $\C^G$, and we define $\STAB(G)$ to be the set of all pure stabilizer states arising as joint eigenstates of such maximal abelian subgroups $\mathcal{L}$. Crucially, for non-elementary finite abelian groups such as $\Z_4$ or $\Z_9$, the Clifford group is \emph{not} transitive on $\STAB(G)$ (for example, on $\Z_4$ the state $(\ket{0}+\ket{2})/\sqrt{2}$ has stabilizer subgroup $\langle X^2, Z^2\rangle \cong \Z_2 \times \Z_2$, whereas $\ket{0}$ has stabilizer $\langle Z\rangle \cong \Z_4$). We therefore prove the Zauner Stability Parabola and the Stabilizer-Fidelity Parabola directly in the joint eigenbasis of an arbitrary maximal abelian subgroup $\mathcal{L}$, without invoking Clifford transitivity.
 
-\begin{lemma}[Self-Contained Zauner Stability Parabola~\cite{Eriksson2026GowersU3}]
+\begin{lemma}[Generalized Zauner Stability Parabola for Maximal Abelian Subgroups]
 \label{lem:zauner-parabola}
-Let $G$ be a finite abelian group of order $d \ge 2$, let $\ket{\psi} \in \C^G$ be any pure state, and let $P(\ket{\psi}) := \sum_{x \in G} |\psi(x)|^4 \in [1/d, 1]$ denote its computational-basis $\ell^4$ purity. Then
+Let $G$ be any finite abelian group of order $d \ge 2$, let $\mathcal{L} \subset \mathcal{W}_G$ be any maximal abelian subgroup of order $d$ with orthonormal joint eigenbasis $\{\ket{\phi_\chi} : \chi \in \widehat{\mathcal{L}}\}$, and for any pure state $\ket{\psi} = \sum_{\chi \in \widehat{\mathcal{L}}} c_\chi \ket{\phi_\chi} \in \C^G$, define its $\mathcal{L}$-basis $\ell^4$ purity $P_{\mathcal{L}}(\ket{\psi}) := \sum_{\chi \in \widehat{\mathcal{L}}} |c_\chi|^4 \in [1/d, 1]$. Then
 \begin{equation}
   \Xi_G(\ket{\psi})
   \;\ge\;
-  \frac{2}{d + 1} + \frac{d + 1}{d - 1}\!\left(P(\ket{\psi}) - \frac{2}{d + 1}\right)^{\!2},
+  \frac{2}{d + 1} + \frac{d + 1}{d - 1}\!\left(P_{\mathcal{L}}(\ket{\psi}) - \frac{2}{d + 1}\right)^{\!2},
   \label{eq:zauner-parabola}
 \end{equation}
-with equality if and only if all $d^2 - d$ off-diagonal ($a \neq 0$) Weyl--Heisenberg probabilities $|\bra{\psi} D_{a,b}\ket{\psi}|^2$ are equal and all $d - 1$ non-trivial diagonal ($a = 0, b \neq 0$) probabilities $|\bra{\psi} Z^b \ket{\psi}|^2$ are equal.
+with equality if and only if all $d^2 - d$ probabilities $|\bra{\psi} W \ket{\psi}|^2$ for $W \in \mathcal{W}_G \setminus \mathcal{L}$ are equal and all $d - 1$ probabilities $|\bra{\psi} W \ket{\psi}|^2$ for $W \in \mathcal{L} \setminus \{I\}$ are equal.
 \end{lemma}
 
 \begin{proof}
-Splitting the sum~\eqref{eq:sre-def} into the identity term $(a, b) = (0, 0)$ (contributing $1$), the $d - 1$ diagonal terms $a = 0, b \neq 0$, and the $d(d - 1)$ off-diagonal terms $a \neq 0$, observe that by Parseval's identity
+Each $W \in \mathcal{L}$ is diagonal in the basis $\{\ket{\phi_\chi}\}$ with eigenvalues $\lambda_0(W)\,\chi(W)$ of unit modulus, where $\lambda_0(W)$ is a fixed phase and $\chi$ runs over the character group $\widehat{\mathcal{L}}$ of order $d$. Hence $\bra{\psi} W \ket{\psi} = \lambda_0(W) \sum_{\chi \in \widehat{\mathcal{L}}} |c_\chi|^2 \chi(W)$, and Parseval's identity over the finite abelian group $\mathcal{L}$ gives
 \[
-  \sum_{b \in \widehat{G}} |\bra{\psi} Z^b \ket{\psi}|^2
+  \sum_{W \in \mathcal{L}} |\bra{\psi} W \ket{\psi}|^2
   \;=\;
-  \sum_{b \in \widehat{G}} \Bigl|\sum_{x \in G} |\psi(x)|^2 \chi_b(x)\Bigr|^2
+  \sum_{W \in \mathcal{L}} \Bigl|\sum_{\chi \in \widehat{\mathcal{L}}} |c_\chi|^2 \chi(W)\Bigr|^2
   \;=\;
-  d \sum_{x \in G} |\psi(x)|^4
+  d \sum_{\chi \in \widehat{\mathcal{L}}} |c_\chi|^4
   \;=\;
-  d\,P(\ket{\psi}),
+  d\,P_{\mathcal{L}}(\ket{\psi}).
 \]
-so $\sum_{b \neq 0} |\bra{\psi} Z^b \ket{\psi}|^2 = d\,P(\ket{\psi}) - 1$. Meanwhile, by completeness of the Weyl--Heisenberg operator basis, $\sum_{a, b} |\bra{\psi} D_{a,b}\ket{\psi}|^2 = d$, so $\sum_{a \neq 0, b} |\bra{\psi} D_{a,b}\ket{\psi}|^2 = d\bigl(1 - P(\ket{\psi})\bigr)$. Applying the Cauchy--Schwarz inequality separately to the $d - 1$ diagonal terms and the $d(d - 1)$ off-diagonal terms gives
+Thus $\sum_{W \in \mathcal{L}\setminus\{I\}} |\bra{\psi} W \ket{\psi}|^2 = d\,P_{\mathcal{L}}(\ket{\psi}) - 1$. Meanwhile, completeness of the orthogonal operator basis $\mathcal{W}_G$ gives $\sum_{W \in \mathcal{W}_G} |\bra{\psi} W \ket{\psi}|^2 = d\,\Tr((\ket{\psi}\bra{\psi})^2) = d$, so $\sum_{W \in \mathcal{W}_G \setminus \mathcal{L}} |\bra{\psi} W \ket{\psi}|^2 = d\bigl(1 - P_{\mathcal{L}}(\ket{\psi})\bigr)$. Splitting $\Xi_G(\ket{\psi}) = \frac{1}{d}\sum_{W \in \mathcal{W}_G} |\bra{\psi} W \ket{\psi}|^4$ into $I$, $\mathcal{L} \setminus \{I\}$ ($d - 1$ terms), and $\mathcal{W}_G \setminus \mathcal{L}$ ($d(d - 1)$ terms), and applying Cauchy--Schwarz separately to the latter two blocks, yields (writing $P := P_{\mathcal{L}}(\ket{\psi})$)
 \begin{align*}
   \Xi_G(\ket{\psi})
   &\ge \frac{1}{d}\!\left(1 + \frac{(d P - 1)^2}{d - 1} + \frac{d^2(1 - P)^2}{d(d - 1)}\right)
@@ -483,24 +491,24 @@ so $\sum_{b \neq 0} |\bra{\psi} Z^b \ket{\psi}|^2 = d\,P(\ket{\psi}) - 1$. Meanw
   &= \frac{(d + 1)P^2 - 4P + 2}{d - 1}
    = \frac{2}{d + 1} + \frac{d + 1}{d - 1}\!\left(P - \frac{2}{d + 1}\right)^{\!2},
 \end{align*}
-which is~\eqref{eq:zauner-parabola}, with equality precisely when both Cauchy--Schwarz applications are flat.
+which is~\eqref{eq:zauner-parabola} (generalizing~\cite{Eriksson2026GowersU3} from $\mathcal{L} = \{Z^b\}$ to arbitrary $\mathcal{L}$), with equality precisely when both Cauchy--Schwarz applications are flat.
 \end{proof}
 
 \begin{theorem}[Exact Stabilizer-Fidelity Parabola \& Dimension-Independent Binary Density Barrier]
 \label{thm:fidelity-parabola}
-Let $G$ be a finite abelian group of order $d \ge 2$, and let $\ket{\psi} \in \C^G$ be any pure state with maximum stabilizer fidelity
+Let $G$ be any finite abelian group of order $d \ge 2$, and let $\ket{\psi} \in \C^G$ be any pure state with maximum stabilizer fidelity
 \[
   F \;:=\; F_{\mathrm{stab}}(\ket{\psi}) \;:=\; \max_{\ket{\phi} \in \STAB(G)} |\braket{\phi}{\psi}|^2 \;\in\; [1/d, 1].
 \]
 \begin{enumerate}[label=(\alph*),leftmargin=2em,itemsep=3pt]
-  \item \textbf{Gowers $U^1 \le U^3$ fidelity bound.} For every pure state $\ket{\psi} \in \C^G$,
+  \item \textbf{Stabilizer-fidelity fourth-power bound.} For every pure state $\ket{\psi} \in \C^G$,
   \begin{equation}
     \Xi_G(\ket{\psi}) \;\ge\; F^4,
     \qquad
     M_2(\ket{\psi}) \;\le\; 4\log_2(1/F).
     \label{eq:u1-fidelity}
   \end{equation}
-  \item \textbf{Exact piecewise Stabilizer-Fidelity Parabola.} Define the minimal computational purity compatible with fidelity $F$,
+  \item \textbf{Exact piecewise Stabilizer-Fidelity Parabola.} Define the minimal stabilizer-basis purity compatible with fidelity $F$,
   \begin{equation}
     P_{\min}(d, F) \;:=\; F^2 + \frac{(1 - F)^2}{d - 1} \;=\; \frac{d F^2 - 2F + 1}{d - 1},
     \label{eq:pmin-def}
@@ -533,22 +541,35 @@ Let $G$ be a finite abelian group of order $d \ge 2$, and let $\ket{\psi} \in \C
 \end{theorem}
 
 \begin{proof}
-\textbf{Part (a).} Choose a Clifford unitary $C$ mapping a fidelity-maximizing stabilizer state $\ket{\phi}$ to the uniform flat stabilizer state $\ket{+} = d^{-1/2}\sum_{x \in G} \ket{x}$, and set $\ket{\tilde{\psi}} = C\ket{\psi}$. Because Clifford unitaries permute the Weyl--Heisenberg group up to phases, $\Xi_G(\ket{\tilde{\psi}}) = \Xi_G(\ket{\psi})$. By Gowers monotonicity $\|\tilde{\psi}\|_{U^1(G)} \le \|\tilde{\psi}\|_{U^3(G)}$~\cite{Gowers2001} (which follows immediately from Cauchy--Schwarz applied twice to~\eqref{eq:u3-def}) and $\|\tilde{\psi}\|_{U^1(G)} = \bigl|d^{-1}\sum_{x \in G} \tilde{\psi}(x)\bigr| = d^{-1/2}|\braket{+}{\tilde{\psi}}| = d^{-1/2} F^{1/2}$, Lemma~\ref{lem:u3-magic} yields
-\[
-  \Xi_G(\ket{\psi}) \;=\; d^4 \|\tilde{\psi}\|_{U^3(G)}^8 \;\ge\; d^4 \|\tilde{\psi}\|_{U^1(G)}^8 \;=\; d^4 (d^{-1/2} F^{1/2})^8 \;=\; F^4.
-\]
+Let $\ket{\phi} \in \STAB(G)$ achieve $F = |\braket{\phi}{\psi}|^2$, and let $\mathcal{L} \subset \mathcal{W}_G$ be a maximal abelian stabilizer subgroup of order $d$ fixing $\ket{\phi}$ (up to phases), with orthonormal joint eigenbasis $\{\ket{\phi_\chi} : \chi \in \widehat{\mathcal{L}}\}$ ordered so that $\ket{\phi_0} = \ket{\phi}$. Expand $\ket{\psi} = \sum_{\chi \in \widehat{\mathcal{L}}} c_\chi \ket{\phi_\chi}$, where $|c_0|^2 = F$ and $\sum_{\chi \neq 0} |c_\chi|^2 = 1 - F$.
 
-\textbf{Part (b).} Now choose a Clifford unitary $C'$ mapping the fidelity-maximizing stabilizer state $\ket{\phi}$ to the computational basis state $\ket{0}$, and let $\ket{\hat{\psi}} = C'\ket{\psi}$, so $|\hat{\psi}(0)|^2 = F$ and $\sum_{x \neq 0} |\hat{\psi}(x)|^2 = 1 - F$. By Cauchy--Schwarz over the $d - 1$ remaining coordinates $x \neq 0$,
+\textbf{Part (a).} Restricting $\Xi_G(\ket{\psi})$ to $\mathcal{L}$ and applying Cauchy--Schwarz together with Parseval's identity $\sum_{W \in \mathcal{L}} |\bra{\psi} W \ket{\psi}|^2 = d\,P_{\mathcal{L}}(\ket{\psi})$ from Lemma~\ref{lem:zauner-parabola} immediately gives
 \[
-  P(\ket{\hat{\psi}})
+  \Xi_G(\ket{\psi})
+  \;\ge\;
+  \frac{1}{d}\sum_{W \in \mathcal{L}} |\bra{\psi} W \ket{\psi}|^4
+  \;\ge\;
+  \frac{1}{d^2}\!\left(\sum_{W \in \mathcal{L}} |\bra{\psi} W \ket{\psi}|^2\right)^{\!2}
   \;=\;
-  F^2 + \sum_{x \neq 0} |\hat{\psi}(x)|^4
+  P_{\mathcal{L}}(\ket{\psi})^2
+  \;\ge\;
+  |c_0|^8
+  \;=\;
+  F^4.
+\]
+(When $\ket{\phi} = \ket{+}$ is the uniform flat state with $\mathcal{L} = \{X^a\}$, this recovers the Gowers uniformity monotonicity $d^4\|\psi\|_{U^3(G)}^8 \ge d^4\|\psi\|_{U^1(G)}^8 = |\braket{+}{\psi}|^8$~\cite{Gowers2001}.)
+
+\textbf{Part (b).} By Cauchy--Schwarz over the $d - 1$ remaining basis states $\chi \neq 0$,
+\[
+  P_{\mathcal{L}}(\ket{\psi})
+  \;=\;
+  F^2 + \sum_{\chi \neq 0} |c_\chi|^4
   \;\ge\;
   F^2 + \frac{(1 - F)^2}{d - 1}
   \;=\;
   P_{\min}(d, F).
 \]
-By Lemma~\ref{lem:zauner-parabola}, $\Xi_G(\ket{\psi}) = \Xi_G(\ket{\hat{\psi}}) \ge \mathcal{Q}_d(P(\ket{\hat{\psi}}))$, where $\mathcal{Q}_d(P) := \frac{2}{d+1} + \frac{d+1}{d-1}(P - \frac{2}{d+1})^2$. Since $\mathcal{Q}_d(P)$ attains its global minimum $\frac{2}{d+1}$ at $P = \frac{2}{d+1}$ and is strictly increasing for $P \ge \frac{2}{d+1}$, we obtain $\Xi_G(\ket{\psi}) \ge \Xi_{\mathrm{LB}}(d, F)$ for all $P(\ket{\hat{\psi}}) \ge P_{\min}(d, F)$.
+By Lemma~\ref{lem:zauner-parabola}, $\Xi_G(\ket{\psi}) \ge \mathcal{Q}_d(P_{\mathcal{L}}(\ket{\psi}))$, where $\mathcal{Q}_d(P) := \frac{2}{d+1} + \frac{d+1}{d-1}(P - \frac{2}{d+1})^2$. Since $\mathcal{Q}_d(P)$ attains its global minimum $\frac{2}{d+1}$ at $P = \frac{2}{d+1}$ and is strictly increasing for $P \ge \frac{2}{d+1}$, we obtain $\Xi_G(\ket{\psi}) \ge \Xi_{\mathrm{LB}}(d, F)$ for all $P_{\mathcal{L}}(\ket{\psi}) \ge P_{\min}(d, F)$.
 
 To prove the strict inequality~\eqref{eq:strict-sharpening} for all $d \ge 2$ and $F \in [1/d, 1)$, first note that $P_{\min}(d, F) - F^2 = (1 - F)^2/(d - 1) > 0$ since $F < 1$, and $P_{\min}(d, F) < 1$ because $1 - P_{\min}(d, F) = (1 - F)(d - 1 + d F - 1)/(d - 1) > 0$.
 \begin{itemize}[leftmargin=1.6em,itemsep=2pt]
@@ -569,12 +590,12 @@ Evaluating~\eqref{eq:pmin-def} at $F = 1$ gives $P_{\min}(d, 1) = 1 \implies \Xi
 \textbf{Part (c).} For $\ket{\Phi_S} = r^{-1/2}\sum_{x \in S} \ket{x}$, its overlap with the flat stabilizer state $\ket{+}$ is $|\braket{+}{\Phi_S}|^2 = r/d = \delta$, so $F_{\mathrm{stab}}(\ket{\Phi_S}) \ge \delta$, and~\eqref{eq:u1-fidelity} immediately yields $\Xi_G(\ket{\Phi_S}) \ge \delta^4$ and $M_2(\ket{\Phi_S}) \le 4\log_2(1/\delta)$.
 \end{proof}
 
-\section{Paley Quadratic-Residue Trap and Exact Legendre--Sali\'e Scale Reduction}
+\section{Paley Quadratic-Residue Trap and Exact Kloosterman--Bessel Scale Reduction}
 \label{sec:paley-legendre}
 
 Theorem~\ref{thm:fidelity-parabola}(c) produces a dramatic arithmetic contrast between two classical number-theoretic states on $\F_p$ ($p \ge 5$ prime) built from the quadratic residues $Q_p := \{x^2 \bmod p : x \in \F_p^*\}$ of size $r = (p-1)/2$: the \emph{binary Paley state} $\ket{\Phi_{Q_p}} = r^{-1/2}\sum_{x \in Q_p} \ket{x}$ and the \emph{signed Legendre character state} $\ket{\chi_p} = (p-1)^{-1/2}\sum_{x \in \F_p^*} \chi(x)\ket{x}$, where $\chi(x) = \bigl(\frac{x}{p}\bigr) \in \{-1, 1\}$ is the Legendre symbol (with $\chi(0) := 0$).
 
-\begin{theorem}[Paley $4$-Bit Density Trap \& Exact Legendre--Sali\'e Scale Reduction]
+\begin{theorem}[Paley $4$-Bit Density Trap \& Exact Kloosterman--Bessel Scale Reduction]
 \label{thm:paley-legendre}
 Let $p \ge 5$ be an odd prime, let $Q_p \subset \F_p^*$ be the set of quadratic residues ($r = (p-1)/2$), and let $\chi : \F_p \to \{-1, 0, 1\}$ be the Legendre symbol with $\chi(0) = 0$.
 \begin{enumerate}[label=(\alph*),leftmargin=2em,itemsep=3pt]
@@ -597,7 +618,7 @@ Let $p \ge 5$ be an odd prime, let $Q_p \subset \F_p^*$ be the set of quadratic 
     S_\chi(p) \;=\; (p - 1)\bigl(p^2 - 3p + 3 + E_1(p)\bigr),
     \label{eq:legendre-scale}
   \end{equation}
-  where $E_1(p)$ is the fourth moment of the Legendre--Sali\'e exponential-sum family:
+  where $E_1(p)$ is the fourth moment of the Kloosterman--Bessel exponential-sum family:
   \begin{equation}
     E_1(p)
     \;:=\;
