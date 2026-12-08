@@ -1,0 +1,239 @@
+{
+  "certificate_sha256": "bc43816f5ee0656df833d646bb0f866d938e1a9215c121a79ffcfa37abf4d375",
+  "checks_passed": 16,
+  "checks_total": 16,
+  "results": {
+    "C01_exact_third_differences": {
+      "quadruples_verified": 2401,
+      "status": "PASS"
+    },
+    "C02_prime_quartic_coeff_independence": {
+      "exact_xi": {
+        "11": "331/1331",
+        "13": "469/2197",
+        "5": "61/125",
+        "7": "127/343"
+      },
+      "status": "PASS"
+    },
+    "C03_birch_cubic_fourth_moment": {
+      "exact_S_Birch": {
+        "11": 2541,
+        "13": 4225,
+        "5": 225,
+        "7": 637
+      },
+      "status": "PASS"
+    },
+    "C04_padic_and_crt_multiplicativity": {
+      "crt_composites": {
+        "10": "61/125",
+        "12": "1",
+        "15": "61/125",
+        "35": "7747/42875",
+        "40": "183/500",
+        "45": "1159/3375",
+        "55": "20191/166375",
+        "77": "42037/456533"
+      },
+      "prime_powers": {
+        "11^1": "331/1331",
+        "5^1": "61/125",
+        "5^2": "113/625",
+        "7^1": "127/343",
+        "7^2": "241/2401"
+      },
+      "raw_cyclo_verified": {
+        "10": "61/125",
+        "12": "1",
+        "15": "61/125",
+        "16": "7/8",
+        "5": "61/125",
+        "7": "127/343",
+        "8": "3/4",
+        "9": "19/27"
+      },
+      "status": "PASS"
+    },
+    "C05_3adic_shifted_law": {
+      "exact_xi": {
+        "3^1": "1",
+        "3^2": "19/27",
+        "3^3": "11/27",
+        "3^4": "17/81"
+      },
+      "status": "PASS"
+    },
+    "C06_2adic_sign_cancellation_law": {
+      "exact_xi": {
+        "2^1": "1",
+        "2^2": "1",
+        "2^3": "3/4",
+        "2^4": "7/8",
+        "2^5": "1/2",
+        "2^6": "5/16"
+      },
+      "status": "PASS"
+    },
+    "C07_parity_reflection_hyperplane": {
+      "exact_trivial_plus_reflection": {
+        "11": 4641,
+        "5": 369,
+        "7": 1105,
+        "9": 2465
+      },
+      "status": "PASS"
+    },
+    "C08_even_state_real_wh_expectations": {
+      "expectations_verified": {
+        "11": 363,
+        "5": 75,
+        "7": 147
+      },
+      "status": "PASS"
+    },
+    "C09_exact_monodromy_staircase_cyclo": {
+      "p_times_xi": {
+        "11": {
+          "k=3": "21/11",
+          "k=4": "331/121",
+          "k=5": "cyclo_deg_5_c0=4721",
+          "k=6": "427/121",
+          "k=7": "279/121",
+          "k=8": "411/121",
+          "kloosterman": "287/121"
+        },
+        "13": {
+          "k=3": "25/13",
+          "k=4": "469/169",
+          "k=5": "485/169",
+          "k=6": "cyclo_deg_6_c0=9649",
+          "k=7": "457/169",
+          "k=8": "cyclo_deg_2_c0=9361",
+          "kloosterman": "33/13"
+        },
+        "7": {
+          "k=3": "13/7",
+          "k=4": "127/49",
+          "k=5": "123/49",
+          "k=6": "cyclo_deg_3_c0=1297",
+          "k=7": "7",
+          "k=8": "7",
+          "kloosterman": "123/49"
+        }
+      },
+      "status": "PASS"
+    },
+    "C10_stabilizer_fidelity_parabola": {
+      "rational_points_verified": 660,
+      "status": "PASS"
+    },
+    "C11_binary_density_barrier_exact": {
+      "status": "PASS",
+      "subsets_verified": 8
+    },
+    "C12_paley_exact_cube_counts": {
+      "paley_table": {
+        "11": {
+          "C3": 125,
+          "Xi": "1/5"
+        },
+        "13": {
+          "C3": 264,
+          "Xi": "11/54"
+        },
+        "17": {
+          "C3": 704,
+          "Xi": "11/64"
+        },
+        "19": {
+          "C3": 945,
+          "Xi": "35/243"
+        },
+        "23": {
+          "C3": 1749,
+          "Xi": "159/1331"
+        },
+        "29": {
+          "C3": 4872,
+          "Xi": "87/686"
+        },
+        "31": {
+          "C3": 5265,
+          "Xi": "13/125"
+        },
+        "5": {
+          "C3": 8,
+          "Xi": "1/2"
+        },
+        "7": {
+          "C3": 21,
+          "Xi": "7/27"
+        }
+      },
+      "status": "PASS"
+    },
+    "C13_legendre_scale_reduction": {
+      "legendre_table": {
+        "11": {
+          "E1": 217,
+          "S_chi": 3080,
+          "Xi": "77/250"
+        },
+        "13": {
+          "E1": 235,
+          "S_chi": 4416,
+          "Xi": "23/108"
+        },
+        "17": {
+          "E1": 423,
+          "S_chi": 10624,
+          "Xi": "83/512"
+        },
+        "19": {
+          "E1": 561,
+          "S_chi": 15624,
+          "Xi": "217/1458"
+        },
+        "23": {
+          "E1": 973,
+          "S_chi": 31592,
+          "Xi": "359/2662"
+        },
+        "29": {
+          "E1": 1307,
+          "S_chi": 57792,
+          "Xi": "129/1372"
+        },
+        "31": {
+          "E1": 1893,
+          "S_chi": 82920,
+          "Xi": "691/6750"
+        },
+        "5": {
+          "E1": 19,
+          "S_chi": 128,
+          "Xi": "1/2"
+        },
+        "7": {
+          "E1": 29,
+          "S_chi": 360,
+          "Xi": "5/18"
+        }
+      },
+      "status": "PASS"
+    },
+    "C14_exact_magic_gap_inequalities": {
+      "primes_verified": 11,
+      "status": "PASS"
+    },
+    "C15_padic_recursive_identity": {
+      "pairs_verified": 198,
+      "status": "PASS"
+    },
+    "C16_ast_purity_audit": {
+      "forbidden_nodes": 0,
+      "status": "PASS"
+    }
+  }
+}
